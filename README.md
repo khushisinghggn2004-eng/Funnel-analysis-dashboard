@@ -143,7 +143,7 @@ The notebook assigns each session its **first** recorded segment. The dashboard 
 - KPI cards: total users, total revenue, drop-off rate, conversion rate
 - Funnel chart, two step comparison bars, revenue by channel, users by device and revenue by region
 
-![User Funnel Analysis page]
+![User Funnel Analysis page](funnel analysis .png)
 
 ### Page 2: Funnel Drop Off Diagnostics
 - Percentage cards for Browse, Add to Cart, Checkout and Purchase
